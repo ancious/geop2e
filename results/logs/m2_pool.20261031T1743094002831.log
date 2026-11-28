@@ -1,0 +1,13 @@
+trial 0: {'e': 0, 'd': 1, 'a': 1, 'trace': 1, 'area': 0, 'cond': 1, 'all': 1, 'random': 1}
+trial 20: {'e': 18, 'd': 21, 'a': 21, 'trace': 21, 'area': 0, 'cond': 21, 'all': 21, 'random': 9}
+trial 40: {'e': 36, 'd': 41, 'a': 41, 'trace': 41, 'area': 0, 'cond': 41, 'all': 41, 'random': 19}
+trial 60: {'e': 55, 'd': 61, 'a': 61, 'trace': 61, 'area': 0, 'cond': 61, 'all': 61, 'random': 29}
+trial 80: {'e': 74, 'd': 81, 'a': 81, 'trace': 81, 'area': 0, 'cond': 81, 'all': 81, 'random': 38}
+trial 100: {'e': 91, 'd': 101, 'a': 101, 'trace': 101, 'area': 0, 'cond': 101, 'all': 101, 'random': 51}
+trial 120: {'e': 111, 'd': 121, 'a': 121, 'trace': 121, 'area': 0, 'cond': 121, 'all': 121, 'random': 65}
+trial 140: {'e': 128, 'd': 141, 'a': 141, 'trace': 141, 'area': 0, 'cond': 141, 'all': 141, 'random': 78}
+trial 160: {'e': 145, 'd': 161, 'a': 161, 'trace': 161, 'area': 0, 'cond': 161, 'all': 161, 'random': 90}
+trial 180: {'e': 160, 'd': 181, 'a': 181, 'trace': 181, 'area': 0, 'cond': 181, 'all': 181, 'random': 100}
+trial 200: {'e': 177, 'd': 201, 'a': 201, 'trace': 201, 'area': 0, 'cond': 201, 'all': 201, 'random': 110}
+trial 209: {'e': 186, 'd': 210, 'a': 210, 'trace': 210, 'area': 0, 'cond': 210, 'all': 210, 'random': 116}
+saved /home/ubclr/projects/new/geop2e/code/minimal/results/m2_pool_210.json

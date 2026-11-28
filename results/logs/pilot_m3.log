@@ -1,0 +1,5 @@
+[si2] T_ref med=0.120mm sym=4
+  full/mid 10 draws: p50 dt=0.6083 p95=0.6155mm
+  C1/mid 10 draws: p50 dt=0.6093 p95=0.6100mm
+  C2C3/mid 10 draws: p50 dt=0.5700 p95=0.6111mm
+saved /home/ubclr/projects/new/geop2e/code/minimal/results/m3_mc_si2_pilot.json

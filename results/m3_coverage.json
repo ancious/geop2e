@@ -1,0 +1,38 @@
+{
+ "protocol": {
+  "run_id": 17934685894002798,
+  "design": "128367_1483fb5d",
+  "D": 20.377973232666395,
+  "injected_sigma_mm": 0.02,
+  "n_mc": 200,
+  "n_mc_ok": 200,
+  "n_fresh": 100,
+  "n_fresh_ok": 100,
+  "nominal_level": 0.95,
+  "coverage_semantics": "fresh = mc_prep chain on reference cloud with disjoint seeds (validates band under the same uncertainty model); generator-level quantiles reported descriptively only"
+ },
+ "band": {
+  "rre_q95": 175.85926990624233,
+  "rre_q50": 11.929710268455523,
+  "dt_q95": 0.062432885111186116,
+  "dt_q50": 0.01705133776021934
+ },
+ "realized": {
+  "rre_p50": 8.90446568769225,
+  "rre_p95": 177.72911398114323,
+  "tte_p50": 0.01752324765006852,
+  "tte_p95": 0.06440338329037976
+ },
+ "coverage": {
+  "rre_within_q95": 0.93,
+  "tte_within_q95": 0.94
+ },
+ "gt_anchored": {
+  "n_ok": 100,
+  "rre_p95": 179.85142795216575,
+  "tte_p95": 0.006412643410153602,
+  "rre_within_q95": 0.86,
+  "tte_within_q95": 1.0,
+  "note": "absolute pose error vs own GT inside the MC band (guards reference bias; a biased reference -> low coverage here even when dispersion coverage is 100%)"
+ }
+}

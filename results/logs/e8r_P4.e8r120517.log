@@ -1,0 +1,2 @@
+NOTE: partial delivery — missing [('P1', 1), ('P1', 2), ('P1', 3), ('P2', 1), ('P2', 2), ('P2', 3), ('P3', 1), ('P3', 2), ('P3', 3), ('P5', 1), ('P5', 2), ('P5', 3)] (continuing with 3)
+bash: line 1: 1722776 Killed                  python3 e8r_reacq.py --parts P4

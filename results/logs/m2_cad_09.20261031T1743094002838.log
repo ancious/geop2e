@@ -1,0 +1,1 @@
+bash: line 1: 4002850 Killed                  python3 m2_criteria.py --part cad --designs 0-9 --shardtag d0-9.20261031T1743094002838

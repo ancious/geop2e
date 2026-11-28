@@ -1,0 +1,308 @@
+{
+ "protocol": {
+  "run_id": 17934667033975007,
+  "arm": "synthetic",
+  "source": "Fusion360 segmentation gallery (NOT ABC)",
+  "seeds": "synthetic: default_rng(20261101+100000+di*1000+ci*100+tr) (disjoint from physical si seeds; +100000 offset)",
+  "settings_all": false,
+  "settings": [
+   "default",
+   "r0.5",
+   "r0.75",
+   "r1.5",
+   "r2.0",
+   "th0.5",
+   "th0.75",
+   "th1.5",
+   "th2.0",
+   "dh0.25",
+   "dh0.5",
+   "dh2.0",
+   "dh4.0",
+   "mu0.01",
+   "mu0.1",
+   "mu10.0",
+   "mu100.0",
+   "r0.5_th0.5",
+   "r0.5_th2.0",
+   "r2.0_th0.5",
+   "r2.0_th2.0",
+   "dh0.5_mu0.1",
+   "dh0.5_mu10.0",
+   "dh2.0_mu0.1",
+   "dh2.0_mu10.0"
+  ],
+  "conditions": [
+   "full",
+   "crop50_noise",
+   "occl30"
+  ],
+  "success": "RRE<1deg & TTE<0.005*D raw (designs treated asymmetric)"
+ },
+ "inputs": {
+  "d0_full_t0": {
+   "_settings": [
+    {
+     "name": "default"
+    },
+    {
+     "name": "r2.0",
+     "r": 2.0
+    }
+   ],
+   "realized_retention": 0.6856313349971986,
+   "lambda_min_selected": 58.64763471209909,
+   "kappa_selected": 471.7447213925538,
+   "eval_note": "p2m vs analytic-support sample of tcad.pts (support-surface fit, not whole mesh)",
+   "init": {
+    "runtime_s": 0.1772759819868952,
+    "median": 0.017507848099644868,
+    "p95": 0.03159635040730419,
+    "inlier_pct": 100.0
+   },
+   "n_pts": 13461,
+   "prod_e8|default": {
+    "runtime_s": 0.22342666902113706,
+    "cpu_s": 0.21607812400000004,
+    "median": 0.01571895574061421,
+    "p95": 0.028528402210937668,
+    "inlier_pct": 100.0,
+    "geo_success": true,
+    "rre_deg": 0.1780205073793366,
+    "tte_mm": 0.0029690915109047912,
+    "pose_success": true
+   },
+   "prod_e8|r2.0": {
+    "runtime_s": 0.2475186120136641,
+    "cpu_s": 0.24084013199999976,
+    "median": 0.015721702995591367,
+    "p95": 0.028510194615637623,
+    "inlier_pct": 100.0,
+    "geo_success": true,
+    "rre_deg": 0.1770298648057163,
+    "tte_mm": 0.0028810605838018788,
+    "pose_success": true
+   }
+  },
+  "d0_full_t1": {
+   "_settings": [
+    {
+     "name": "default"
+    },
+    {
+     "name": "r2.0",
+     "r": 2.0
+    }
+   ],
+   "realized_retention": 0.6851729231396119,
+   "lambda_min_selected": 58.64763471209909,
+   "kappa_selected": 471.7447213925538,
+   "eval_note": "p2m vs analytic-support sample of tcad.pts (support-surface fit, not whole mesh)",
+   "init": {
+    "runtime_s": 0.09810627897968516,
+    "median": 0.01526919615573824,
+    "p95": 0.02790058807424601,
+    "inlier_pct": 100.0
+   },
+   "n_pts": 13452,
+   "prod_e8|default": {
+    "runtime_s": 0.1774075970170088,
+    "cpu_s": 0.17740581999999971,
+    "median": 0.01589459605291349,
+    "p95": 0.028915814573522214,
+    "inlier_pct": 100.0,
+    "geo_success": true,
+    "rre_deg": 0.2891588738814456,
+    "tte_mm": 0.0013239316077920387,
+    "pose_success": true
+   },
+   "prod_e8|r2.0": {
+    "runtime_s": 0.20001796103315428,
+    "cpu_s": 0.2000091409999989,
+    "median": 0.015839636304391225,
+    "p95": 0.02887902845343261,
+    "inlier_pct": 100.0,
+    "geo_success": true,
+    "rre_deg": 0.29134229978785603,
+    "tte_mm": 0.0011236060458138042,
+    "pose_success": true
+   }
+  },
+  "d0_crop50_noise_t0": {
+   "_settings": [
+    {
+     "name": "default"
+    },
+    {
+     "name": "r2.0",
+     "r": 2.0
+    }
+   ],
+   "realized_retention": 0.30968267712524833,
+   "lambda_min_selected": 58.64763471209909,
+   "kappa_selected": 471.7447213925538,
+   "eval_note": "p2m vs analytic-support sample of tcad.pts (support-surface fit, not whole mesh)",
+   "init": {
+    "runtime_s": 0.13123874500161037,
+    "median": 0.06933190570703707,
+    "p95": 0.7304254172500372,
+    "inlier_pct": 98.34031100478468
+   },
+   "n_pts": 6688,
+   "prod_e8|default": {
+    "runtime_s": 0.08753948996309191,
+    "cpu_s": 0.08753726700000009,
+    "median": 0.06802734818639006,
+    "p95": 0.7832154110070608,
+    "inlier_pct": 98.22069377990431,
+    "geo_success": true,
+    "rre_deg": 26.60013564582991,
+    "tte_mm": 1.4521137001507043,
+    "pose_success": false
+   },
+   "prod_e8|r2.0": {
+    "runtime_s": 0.1072960970341228,
+    "cpu_s": 0.1072982480000011,
+    "median": 0.06813348101004657,
+    "p95": 0.590295948674014,
+    "inlier_pct": 99.52153110047847,
+    "geo_success": true,
+    "rre_deg": 1.4303125625195219,
+    "tte_mm": 0.7463876382231563,
+    "pose_success": false
+   }
+  },
+  "d0_crop50_noise_t1": {
+   "_settings": [
+    {
+     "name": "default"
+    },
+    {
+     "name": "r2.0",
+     "r": 2.0
+    }
+   ],
+   "realized_retention": 0.33907197066164113,
+   "lambda_min_selected": 58.64763471209909,
+   "kappa_selected": 471.7447213925538,
+   "eval_note": "p2m vs analytic-support sample of tcad.pts (support-surface fit, not whole mesh)",
+   "init": {
+    "runtime_s": 0.10899061901727691,
+    "median": 0.053131328858350355,
+    "p95": 0.4143052345292841,
+    "inlier_pct": 98.98934717290358
+   },
+   "n_pts": 7322,
+   "prod_e8|default": {
+    "runtime_s": 0.08892133604967967,
+    "cpu_s": 0.08892412299999997,
+    "median": 0.05024080376168384,
+    "p95": 0.41771201985802237,
+    "inlier_pct": 98.98934717290358,
+    "geo_success": true,
+    "rre_deg": 0.8025185344049447,
+    "tte_mm": 0.012700361078480731,
+    "pose_success": true
+   },
+   "prod_e8|r2.0": {
+    "runtime_s": 0.10551678400952369,
+    "cpu_s": 0.10551824899999929,
+    "median": 0.04996858399185373,
+    "p95": 0.4172164190497688,
+    "inlier_pct": 98.98934717290358,
+    "geo_success": true,
+    "rre_deg": 0.5051500992211428,
+    "tte_mm": 0.01274536013511799,
+    "pose_success": true
+   }
+  },
+  "d0_occl30_t0": {
+   "_settings": [
+    {
+     "name": "default"
+    },
+    {
+     "name": "r2.0",
+     "r": 2.0
+    }
+   ],
+   "realized_retention": 0.11297305556970406,
+   "lambda_min_selected": 58.64763471209909,
+   "kappa_selected": 471.7447213925538,
+   "eval_note": "p2m vs analytic-support sample of tcad.pts (support-surface fit, not whole mesh)",
+   "init": {
+    "runtime_s": 0.05002040695399046,
+    "median": 0.0428368998057337,
+    "p95": 0.09725854033161553,
+    "inlier_pct": 100.0
+   },
+   "n_pts": 2218,
+   "prod_e8|default": {
+    "runtime_s": 0.004212094005197287,
+    "cpu_s": 0.004212975999999813,
+    "median": 0.04146082030011477,
+    "p95": 0.09134586981722607,
+    "inlier_pct": 100.0,
+    "geo_success": true,
+    "rre_deg": 27.002972642894907,
+    "tte_mm": 0.362085215678829,
+    "pose_success": false
+   },
+   "prod_e8|r2.0": {
+    "runtime_s": 0.011356531991623342,
+    "cpu_s": 0.011413047000001342,
+    "median": 0.01755027296106474,
+    "p95": 0.03098806021094096,
+    "inlier_pct": 100.0,
+    "geo_success": true,
+    "rre_deg": 0.04267431142525994,
+    "tte_mm": 0.011802237208717465,
+    "pose_success": true
+   }
+  },
+  "d0_occl30_t1": {
+   "_settings": [
+    {
+     "name": "default"
+    },
+    {
+     "name": "r2.0",
+     "r": 2.0
+    }
+   ],
+   "realized_retention": 0.2541639077064127,
+   "lambda_min_selected": 58.64763471209909,
+   "kappa_selected": 471.7447213925538,
+   "eval_note": "p2m vs analytic-support sample of tcad.pts (support-surface fit, not whole mesh)",
+   "init": {
+    "runtime_s": 0.07117745996220037,
+    "median": 0.015938537003271434,
+    "p95": 0.02917141383356198,
+    "inlier_pct": 100.0
+   },
+   "n_pts": 4990,
+   "prod_e8|default": {
+    "runtime_s": 0.008379239996429533,
+    "cpu_s": 0.008379956999998939,
+    "median": 0.015421981086555892,
+    "p95": 0.02780532505669983,
+    "inlier_pct": 100.0,
+    "geo_success": true,
+    "rre_deg": 0.12491649725113214,
+    "tte_mm": 0.0012304088283541248,
+    "pose_success": true
+   },
+   "prod_e8|r2.0": {
+    "runtime_s": 0.01673628605203703,
+    "cpu_s": 0.01673513100000079,
+    "median": 0.015421981706478335,
+    "p95": 0.02780532442568966,
+    "inlier_pct": 100.0,
+    "geo_success": true,
+    "rre_deg": 0.1249165572500658,
+    "tte_mm": 0.0012304083731714697,
+    "pose_success": true
+   }
+  }
+ }
+}

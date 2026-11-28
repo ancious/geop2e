@@ -1,0 +1,1 @@
+bash: line 1: 4002812 Killed                  python3 m1_sensitivity.py --arm physical --parts 3 --shardtag si3.20261031T1743094002800

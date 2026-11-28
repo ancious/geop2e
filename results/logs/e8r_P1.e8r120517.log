@@ -1,0 +1,35 @@
+NOTE: partial delivery — missing [('P2', 1), ('P2', 2), ('P2', 3), ('P3', 1), ('P3', 2), ('P3', 3), ('P4', 1), ('P4', 2), ('P4', 3), ('P5', 1), ('P5', 2), ('P5', 3)] (continuing with 3)
+[P1 acq1] ref p2m med=0.237mm sym=2 ext=215mm sanity=OK (45s)
+  trial00 ang=41deg | icp_p2plane=60.00deg/N geop2e_e8=59.99deg/N geop2e_cal_oracle=59.99deg/N
+  trial01 ang=31deg | icp_p2plane=60.00deg/N geop2e_e8=60.02deg/N geop2e_cal_oracle=60.02deg/N
+  trial02 ang=43deg | icp_p2plane=60.00deg/N geop2e_e8=60.02deg/N geop2e_cal_oracle=60.02deg/N
+  trial03 ang=53deg | icp_p2plane=60.00deg/N geop2e_e8=59.99deg/N geop2e_cal_oracle=59.99deg/N
+  trial04 ang=55deg | icp_p2plane=60.00deg/N geop2e_e8=59.99deg/N geop2e_cal_oracle=59.99deg/N
+  trial05 ang=39deg | icp_p2plane=60.00deg/N geop2e_e8=60.02deg/N geop2e_cal_oracle=60.02deg/N
+  trial06 ang=29deg | icp_p2plane=60.00deg/N geop2e_e8=60.02deg/N geop2e_cal_oracle=60.02deg/N
+  trial07 ang=57deg | icp_p2plane=0.00deg/Y geop2e_e8=0.18deg/Y geop2e_cal_oracle=0.18deg/Y
+  trial08 ang=42deg | icp_p2plane=60.00deg/N geop2e_e8=59.99deg/N geop2e_cal_oracle=59.99deg/N
+  trial09 ang=29deg | icp_p2plane=60.00deg/N geop2e_e8=60.02deg/N geop2e_cal_oracle=60.02deg/N
+[P1 acq2] ref p2m med=0.238mm sym=2 ext=215mm sanity=OK (43s)
+  trial00 ang=41deg | icp_p2plane=60.00deg/N geop2e_e8=59.98deg/N geop2e_cal_oracle=59.98deg/N
+  trial01 ang=31deg | icp_p2plane=60.00deg/N geop2e_e8=60.00deg/N geop2e_cal_oracle=60.00deg/N
+  trial02 ang=43deg | icp_p2plane=60.00deg/N geop2e_e8=59.98deg/N geop2e_cal_oracle=59.98deg/N
+  trial03 ang=53deg | icp_p2plane=0.00deg/Y geop2e_e8=0.17deg/Y geop2e_cal_oracle=0.17deg/Y
+  trial04 ang=55deg | icp_p2plane=0.00deg/Y geop2e_e8=0.17deg/Y geop2e_cal_oracle=0.17deg/Y
+  trial05 ang=39deg | icp_p2plane=60.00deg/N geop2e_e8=59.98deg/N geop2e_cal_oracle=59.98deg/N
+  trial06 ang=29deg | icp_p2plane=60.00deg/N geop2e_e8=60.00deg/N geop2e_cal_oracle=60.00deg/N
+  trial07 ang=57deg | icp_p2plane=60.00deg/N geop2e_e8=59.98deg/N geop2e_cal_oracle=59.98deg/N
+  trial08 ang=42deg | icp_p2plane=60.00deg/N geop2e_e8=60.00deg/N geop2e_cal_oracle=60.00deg/N
+  trial09 ang=29deg | icp_p2plane=60.00deg/N geop2e_e8=59.98deg/N geop2e_cal_oracle=59.98deg/N
+[P1 acq3] ref p2m med=0.243mm sym=2 ext=216mm sanity=OK (35s)
+  trial00 ang=41deg | icp_p2plane=60.00deg/N geop2e_e8=59.96deg/N geop2e_cal_oracle=59.96deg/N
+  trial01 ang=31deg | icp_p2plane=60.00deg/N geop2e_e8=59.96deg/N geop2e_cal_oracle=59.96deg/N
+  trial02 ang=43deg | icp_p2plane=0.00deg/Y geop2e_e8=0.16deg/Y geop2e_cal_oracle=0.16deg/Y
+  trial03 ang=53deg | icp_p2plane=0.00deg/Y geop2e_e8=0.16deg/Y geop2e_cal_oracle=0.16deg/Y
+  trial04 ang=55deg | icp_p2plane=60.00deg/N geop2e_e8=59.97deg/N geop2e_cal_oracle=59.97deg/N
+  trial05 ang=39deg | icp_p2plane=60.00deg/N geop2e_e8=59.97deg/N geop2e_cal_oracle=59.97deg/N
+  trial06 ang=29deg | icp_p2plane=60.00deg/N geop2e_e8=59.96deg/N geop2e_cal_oracle=59.96deg/N
+  trial07 ang=57deg | icp_p2plane=0.00deg/Y geop2e_e8=0.16deg/Y geop2e_cal_oracle=0.16deg/Y
+  trial08 ang=42deg | icp_p2plane=0.00deg/Y geop2e_e8=0.16deg/Y geop2e_cal_oracle=0.16deg/Y
+  trial09 ang=29deg | icp_p2plane=60.00deg/N geop2e_e8=59.96deg/N geop2e_cal_oracle=59.96deg/N
+saved /home/ubclr/projects/new/geop2e/code/minimal/results/e8r_reacq.json

@@ -1,0 +1,35 @@
+NOTE: partial delivery — missing [('P1', 1), ('P1', 2), ('P1', 3), ('P2', 1), ('P2', 2), ('P2', 3), ('P3', 1), ('P3', 2), ('P3', 3), ('P5', 1), ('P5', 2), ('P5', 3)] (continuing with 3)
+[P4 acq1] ref p2m med=0.139mm sym=1 ext=194mm sanity=OK (53s)
+  trial00 ang=22deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+  trial01 ang=32deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+  trial02 ang=19deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+  trial03 ang=31deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+  trial04 ang=35deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+  trial05 ang=48deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+  trial06 ang=47deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+  trial07 ang=58deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+  trial08 ang=22deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+  trial09 ang=30deg | icp_p2plane=0.00deg/Y geop2e_e8=0.06deg/Y geop2e_cal_oracle=0.06deg/Y
+[P4 acq2] ref p2m med=0.143mm sym=1 ext=193mm sanity=OK (48s)
+  trial00 ang=22deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+  trial01 ang=32deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+  trial02 ang=19deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+  trial03 ang=31deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+  trial04 ang=35deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+  trial05 ang=48deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+  trial06 ang=47deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+  trial07 ang=58deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+  trial08 ang=22deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+  trial09 ang=30deg | icp_p2plane=0.00deg/Y geop2e_e8=0.08deg/Y geop2e_cal_oracle=0.08deg/Y
+[P4 acq3] ref p2m med=0.137mm sym=1 ext=186mm sanity=OK (40s)
+  trial00 ang=22deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+  trial01 ang=32deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+  trial02 ang=19deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+  trial03 ang=31deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+  trial04 ang=35deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+  trial05 ang=48deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+  trial06 ang=47deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+  trial07 ang=58deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+  trial08 ang=22deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+  trial09 ang=30deg | icp_p2plane=0.00deg/Y geop2e_e8=0.09deg/Y geop2e_cal_oracle=0.09deg/Y
+saved results/e8r_shard_P4_29726.json

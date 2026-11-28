@@ -1,0 +1,12 @@
+[si1] T_ref med=0.232mm sym=2
+  full/low 250 draws: p50 dt=0.0287 p95=0.0776mm
+  full/low 500 draws: p50 dt=0.0287 p95=0.0778mm
+  full/mid 250 draws: p50 dt=0.0288 p95=0.0777mm
+  full/mid 500 draws: p50 dt=0.0288 p95=0.0772mm
+  full/high 250 draws: p50 dt=0.0289 p95=0.0773mm
+  full/high 500 draws: p50 dt=0.0289 p95=0.0770mm
+  C1/mid 250 draws: p50 dt=0.0284 p95=0.0734mm
+  C1/mid 500 draws: p50 dt=0.0284 p95=0.0734mm
+  C2C3/mid 250 draws: p50 dt=0.0286 p95=0.0774mm
+  C2C3/mid 500 draws: p50 dt=0.0286 p95=0.0770mm
+saved /home/ubclr/projects/new/geop2e/code/minimal/results/m3_mc_si1_probe500.json

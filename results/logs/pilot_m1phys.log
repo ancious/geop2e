@@ -1,0 +1,8 @@
+[P si=2] ref med=0.120 sym=4 ext=210mm
+  si2_intact_t0 done
+  si2_intact_t1 done
+  si2_crop50_t0 done
+  si2_crop50_t1 done
+  si2_crop30_t0 done
+  si2_crop30_t1 done
+saved /home/ubclr/projects/new/geop2e/code/minimal/results/m1_sens_physical_pilot.json

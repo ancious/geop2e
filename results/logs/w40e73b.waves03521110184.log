@@ -1,0 +1,22 @@
+[si3] T_ref med=0.139mm sym=1
+  full/low 250 draws: p50 dt=0.1176 p95=0.1213mm
+  full/low 500 draws: p50 dt=0.1177 p95=0.1213mm
+  full/low 750 draws: p50 dt=0.1177 p95=0.1214mm
+  full/low 1000 draws: p50 dt=0.1177 p95=0.1214mm
+  full/mid 250 draws: p50 dt=0.1126 p95=0.1169mm
+  full/mid 500 draws: p50 dt=0.1126 p95=0.1167mm
+  full/mid 750 draws: p50 dt=0.1126 p95=0.1165mm
+  full/mid 1000 draws: p50 dt=0.1125 p95=0.1165mm
+  full/high 250 draws: p50 dt=0.0935 p95=0.0996mm
+  full/high 500 draws: p50 dt=0.0937 p95=0.0997mm
+  full/high 750 draws: p50 dt=0.0935 p95=0.0996mm
+  full/high 1000 draws: p50 dt=0.0936 p95=0.0997mm
+  C1/mid 250 draws: p50 dt=0.1120 p95=0.1151mm
+  C1/mid 500 draws: p50 dt=0.1121 p95=0.1151mm
+  C1/mid 750 draws: p50 dt=0.1121 p95=0.1151mm
+  C1/mid 1000 draws: p50 dt=0.1121 p95=0.1151mm
+  C2C3/mid 250 draws: p50 dt=0.1205 p95=0.1243mm
+  C2C3/mid 500 draws: p50 dt=0.1206 p95=0.1242mm
+  C2C3/mid 750 draws: p50 dt=0.1206 p95=0.1243mm
+  C2C3/mid 1000 draws: p50 dt=0.1206 p95=0.1242mm
+saved /home/ubclr/projects/new/geop2e/code/minimal/results/m3_mc_si3_1000.json

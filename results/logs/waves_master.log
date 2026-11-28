@@ -1,0 +1,28 @@
+[wave waves03521110184] launch: python3 m2_criteria.py --part pool --trials 210
+[wave waves03521110184] launch: python3 m2_criteria.py --part cad --designs 0-9
+[wave waves03521110184] launch: python3 m2_criteria.py --part cad --designs 10-19
+[wave waves03521110184] launch: python3 m2_criteria.py --part cad --designs 20-29
+[wave waves03521110184] launch: python3 m1_sensitivity.py --arm synthetic --designs 0-9
+[wave waves03521110184] launch: python3 m1_sensitivity.py --arm synthetic --designs 10-19
+[wave waves03521110184] launch: python3 m1_sensitivity.py --arm synthetic --designs 20-29
+[wave waves03521110184] wave done
+[wave waves03521110184] WAVE1 complete
+[wave waves03521110184] launch: python3 m1_sensitivity.py --arm physical --parts 3
+[wave waves03521110184] launch: python3 m1_sensitivity.py --arm physical --parts 4
+[wave waves03521110184] launch: python3 m1_sensitivity.py --arm physical --parts 5
+[wave waves03521110184] launch: python3 m3_mc.py --parts 1 --draws 1000
+[wave waves03521110184] launch: python3 m3_mc.py --parts 2 --draws 1000
+[wave waves03521110184] wave done
+[wave waves03521110184] WAVE2 complete
+[wave waves03521110184] launch: python3 m3_mc.py --parts 3 --draws 1000
+[wave waves03521110184] launch: python3 m3_mc.py --parts 4 --draws 1000
+[wave waves03521110184] launch: python3 m3_mc.py --parts 5 --draws 1000
+[wave waves03521110184] launch: python3 m3_mc.py --coverage
+[wave waves03521110184] wave done
+[wave waves03521110184] ALL WAVES COMPLETE
+cohort: {"physical": {"n_inputs": 372, "n_shards": 5, "run_id": 17934685894002798}, "synthetic": {"n_inputs": 1800, "n_shards": 2, "run_id": 17934685894002798}}
+saved /home/ubclr/projects/new/geop2e/code/minimal/results/m1_report.1793537824.1.md
+saved /home/ubclr/projects/new/geop2e/code/minimal/results/tauobs_rethresh.1793537824.1.json and /home/ubclr/projects/new/geop2e/code/minimal/results/tauobs_rethresh.1793537824.1.md
+  self-check AUC (strict) = 0.8889  (manuscript: 0.92)
+  self-check AUC (majority) = 0.8889  (manuscript: 0.92)
+[wave waves03521110184] reports done

@@ -1,0 +1,1 @@
+bash: line 1: 10252 Killed                  python3 m1_sensitivity.py --arm synthetic --designs 20-29
