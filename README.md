@@ -24,7 +24,7 @@ selection, analytical Jacobians on SE(3), and geometric hypothesis verification.
 | `data/cad_printed_parts/` | Fine STL meshes + scaled STEP models of the printed parts |
 
 Large raw artifacts (original vendor scans of the printed parts, E8/E9 evaluation meshes,
-RPM-Net pair archives; ~2.4 GB) are **not** in this repository — see
+RPM-Net pair archives, and the 15 raw re-acquisition scans; ~3.3 GB) are **not** in this repository — see
 `large_files_manifest.md` for exact files, sizes, and where they will be archived.
 
 Real industrial **gear scans** contain project-specific inspection information and are
@@ -47,7 +47,7 @@ build. Experiments were run on CPU (Ubuntu 24.04, i7-12700K, 21 GB RAM).
 | Table 4 / 5 (printed parts, crop stress) | `results/e8e_bench*.json`, `results/e8h_defect*.json`, `results/E8_FIRSTPASS_REPORT.md`; part data in `data/printed_parts/` | `code/minimal/e8e_bench.py`, `e8h_defect.py` |
 | Table 8/9, Fig. 14 (occlusion stress test, 4,500 runs) | `results/e9/analysis.1.json` (**main 4,500-run analysis** — `analysis.json` is a null-test), `results/e9/focus.4.jsonl` (deployed GB arm, 300 trials), `results/e9/d1_gate.json` (λ_min certificates + LOPO), `results/e9/main.jsonl` (G1 failures for panel (c)) | `code/minimal/e9_viewpoint_occlusion.py`; figure: `python code/figures/fig12_gpt6.py` (reads `results/e9/fig12_data.json`, regenerated from `focus.4.jsonl` + `d1_gate.json`; in-sample AUC = 0.9234 → "0.92") |
 | Fig. 15 (success–runtime Pareto; Fig. 13 at revision 1) | `results/e9/analysis.1.json` aggregates | `code/figures/fig13_flatui.py` (aggregates currently hardcoded — TODO: parametrize) |
-| HV ablation (Sec. 4.5 / response letter) | `results/e3_hv_ablation_full.json`, `results/e3b_forced_trigger.json` | `code/minimal/e3_hv_ablation.py`, `e3b_forced_trigger.py` |
+| HV ablation (Sec. 4.7 of the final manuscript; response-letter rounds) | `results/e3_hv_ablation_full.json`, `results/e3b_forced_trigger.json` | `code/minimal/e3_hv_ablation.py`, `e3b_forced_trigger.py` |
 | Sec. 4.5, Table 7 (independent re-acquisition: 5 parts x 3 new scans, recovered-perturbation trials, 30/30 fully constrained) | `results/e8r_reacq_merged.json` (merged), `results/e8r_shard_P*.json` (per-part), `results/e8r_report_e8r_reacq_merged.md` | `code/minimal/e8r_reacq.py` (needs the raw vendor scans listed in `large_files_manifest.md`), `code/minimal/e8r_report.py` |
 | Sec. 4.5, Fig. 13 (axis-degeneracy-triggered yaw anchoring on the thin plate 21644) | `results/e8s_cache/t4_yaw_errors.json` (figure data), `t4_summary.json` / `t4_archive.json`, three processed thin-plate scans `21644_*_acq*.npz` + coarse-pose caches | `code/minimal/e8s_yawsolve.py`; suite: `python code/minimal/test_e8s.py` (T1–T5) |
 | Sec. 4.6, Table S6 (parameter sensitivity sweep, 89,800 solves, 199/216 stable) | `results/m1_sens_synthetic_*.json` (30 designs), `results/m1_sens_physical_*.json` (5 parts), `results/m1_report.md` (aggregated report) | `code/minimal/m1_sensitivity.py` (arm synthetic/physical), `code/minimal/m1_report.py`; per-cell grid also shipped as the journal Supplementary CSV |
