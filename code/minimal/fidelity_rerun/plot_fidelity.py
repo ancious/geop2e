@@ -49,11 +49,8 @@ for ax in (a, b):
 a.set_xlim(5e-5, 1e-1)
 a.set_xlabel(r"Rotation Error ($^\circ$)"); a.set_ylabel("Fraction of trials below threshold")
 a.set_title("(a) Micro-scale rotation accuracy", fontsize=10.5, fontweight='bold')
-a.grid(True, which="both", alpha=0.25, lw=0.5)
 b.set_xlim(1e-3, 2.0)
 b.set_xlabel(r"Translation Error / ($10^{-3}\,D$)")
-b.set_title("(b) Micro-scale translation accuracy", fontsize=10.5, fontweight='bold')
-b.grid(True, which="both", alpha=0.25, lw=0.5)
 fig.legend(*a.get_legend_handles_labels(), loc="lower center", ncol=3, frameon=False,
            bbox_to_anchor=(0.5, -0.02))
 fig.tight_layout(rect=(0, 0.06, 1, 1))
